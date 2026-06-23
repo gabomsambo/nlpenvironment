@@ -1,0 +1,10 @@
+# Python dependencies for the GRI obligation extractor
+pymupdf>=1.24      # read the PDF (text + layout/geometry)
+openpyxl>=3.1      # read/write .xlsx
+pytest>=7.0        # run the tests (optional)
+
+# The optional --judge QA pass needs NO extra packages (it uses the standard library).
+# To enable the LLM review, set these env vars to any OpenAI-compatible provider:
+#   LLM_API_KEY   your key (OpenAI, OpenRouter, Groq, Together, local Ollama, ...)
+#   LLM_BASE_URL  provider endpoint (default https://api.openai.com/v1)
+#   LLM_MODEL     model name (default gpt-4o-mini)
